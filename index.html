@@ -444,6 +444,71 @@
       border-bottom: 2px solid var(--gold);
     }
 
+
+/* ── EVENTS ── */
+#events {
+  background: var(--bg);
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.event-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.event-card:hover {
+  border-color: rgba(201, 168, 76, 0.45);
+  background: var(--bg3);
+}
+
+.event-date {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.event-title {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: #f0e9d6;
+  margin-bottom: 10px;
+}
+
+.event-desc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.event-link {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.event-link:hover {
+  color: var(--gold-light);
+}
+
+
     /* ── ABOUT ── */
     #about {
       background: var(--bg2);
@@ -561,6 +626,7 @@
     <li><a href="#research">Research</a></li>
     <li><a href="#team">Team</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="#events">Events</a></li>
     <li><a href="#contact" class="nav-cta">Join Us</a></li>
   </ul>
 
@@ -582,7 +648,7 @@
   <div class="hero-stats">
     <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Members</span></div>
     <div class="stat"><span class="stat-num">12</span><span class="stat-label">Papers Published</span></div>
-    <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Events / Year</span></div>
+    <div class="stat"><span class="stat-num">Many</span><span class="stat-label">Events / Year</span></div>
   </div>
 </section>
 
@@ -677,7 +743,7 @@
       -->
       <div class="member-img-placeholder">KS</div>
       <p class="member-role">President</p>
-      <h3 class="member-name">Karthik Singh</h3>
+      <h3 class="member-name">Yashdeep Dash</h3>
       <p class="member-bio">Final year B.Com student. Passionate about equity research and building a research culture on campus.</p>
       <div class="member-links">
         <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
@@ -687,9 +753,9 @@
     <!-- VICE PRESIDENT -->
     <div class="member-card">
       <div class="member-img-placeholder">RP</div>
-      <p class="member-role">Vice President</p>
-      <h3 class="member-name">Yashdeep Dash</h3>
-      <p class="member-bio">Very Handsome Boy. Always Naughty</p>
+      <p class="member-role">President</p>
+      <h3 class="member-name">Sujay Joshi</h3>
+      <p class="member-bio">Idk what to trype here </p>
       <div class="member-links">
         <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
       </div>
@@ -698,8 +764,8 @@
     <!-- HEAD OF RESEARCH -->
     <div class="member-card">
       <div class="member-img-placeholder">AM</div>
-      <p class="member-role">Head of Research</p>
-      <h3 class="member-name">Aryan Mehta</h3>
+      <p class="member-role">President </p>
+      <h3 class="member-name">Astha</h3>
       <p class="member-bio">CFA Level 1 candidate. Oversees all research publications and peer review within the club.</p>
       <div class="member-links">
         <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
@@ -709,9 +775,9 @@
     <!-- HEAD OF EVENTS -->
     <div class="member-card">
       <div class="member-img-placeholder">SV</div>
-      <p class="member-role">Head of Events</p>
-      <h3 class="member-name">Shruti Verma</h3>
-      <p class="member-bio">Organises case competitions, market simulations, and guest lectures throughout the year.</p>
+      <p class="member-role">President </p>
+      <h3 class="member-name">Madhav Agarwal</h3>
+      <p class="member-bio">Final Year Bcom student </p>
       <div class="member-links">
         <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
       </div>
@@ -720,9 +786,9 @@
     <!-- TREASURER -->
     <div class="member-card">
       <div class="member-img-placeholder">NK</div>
-      <p class="member-role">Treasurer</p>
-      <h3 class="member-name">Neil Kapoor</h3>
-      <p class="member-bio">Manages club finances and sponsorships. Keen interest in derivatives and options pricing.</p>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Anwesha Sarangi</h3>
+      <p class="member-bio">Promotions and Design Head</p>
       <div class="member-links">
         <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
       </div>
@@ -731,7 +797,7 @@
     <!-- SOCIAL MEDIA -->
     <div class="member-card">
       <div class="member-img-placeholder">DG</div>
-      <p class="member-role">Head of Marketing</p>
+      <p class="member-role">Vice President</p>
       <h3 class="member-name">Diya Gupta</h3>
       <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
       <div class="member-links">
@@ -739,6 +805,127 @@
       </div>
     </div>
 
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-img-placeholder">DG</div>
+      <p class="member-role">Vice President</p>
+      <h3 class="member-name">Diya Gupta</h3>
+      <p class="member-bio">Runs the club's social media and newsletter. Makes finance accessible and engaging for all students.</p>
+      <div class="member-links">
+        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+    
+
+  </div>
+</section>
+
+
+<!-- ══ EVENTS ══ -->
+<section id="events">
+  <p class="section-eyebrow">Events</p>
+  <h2 class="section-title">Gatherings &amp; competitions</h2>
+  <p class="section-sub">Stock pitches, macro panels, and workshops where members put market theory into practice.</p>
+
+  <div class="events-grid">
+    <!-- EVENT 1 -->
+    <div class="event-card">
+      <div>
+        <p class="event-date">Upcoming &nbsp;·&nbsp; Feb 2027</p>
+        <h3 class="event-title">Annual Stock Pitch Invitational</h3>
+        <p class="event-desc">Teams present long/short equity theses in front of alumni and market practitioners.</p>
+      </div>
+      <a class="event-link" href="event-detail.html?event=stock-pitch">Know More →</a>
+    </div>
+
+    <!-- EVENT 2 -->
+    <div class="event-card">
+      <div>
+        <p class="event-date">Workshop &nbsp;·&nbsp; Mar 2027</p>
+        <h3 class="event-title">Financial Modeling &amp; DCF Lab</h3>
+        <p class="event-desc">Hands-on session building three-statement models and valuation comps from scratch.</p>
+      </div>
+      <a class="event-link" href="event-detail.html?event=dcf-lab">Know More →</a>
+    </div>
   </div>
 </section>
 
@@ -777,7 +964,7 @@
 
 <!-- ══ FOOTER ══ -->
 <footer>
-  <span>© 2025 Wall Street Society</span>
+  <span>© 2026 Wall Street Society</span>
   <span>wallstreetsociety.in</span>
 </footer>
 
