@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Details — Wall Street Society</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --gold: #c9a84c;
+      --gold-light: #e8c96a;
+      --bg: #080808;
+      --bg2: #0f0f0f;
+      --bg3: #161616;
+      --border: #1e1e1e;
+      --text: #e8e2d0;
+      --muted: #6a6050;
+      --serif: 'Playfair Display', serif;
+      --sans: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 48px;
+      height: 64px;
+      background: rgba(8, 8, 8, 0.92);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-brand {
+      font-family: var(--serif);
+      font-size: 1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .back-link {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .back-link:hover { color: var(--gold-light); }
+
+    main {
+      max-width: 760px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 72px 24px 96px;
+      flex: 1;
+    }
+
+    .event-meta-top {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.15;
+      color: #f0e9d6;
+      margin-bottom: 28px;
+    }
+
+    .info-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    .info-cell {
+      background: var(--bg2);
+      padding: 18px 20px;
+    }
+
+    .info-label {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .info-val {
+      font-size: 0.92rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .detail-body p {
+      color: #c7c0ae;
+      margin-bottom: 18px;
+      font-size: 0.98rem;
+    }
+
+    .detail-body h2 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      color: #f0e9d6;
+      margin: 28px 0 12px;
+    }
+
+    .detail-body ul {
+      padding-left: 20px;
+      color: #c7c0ae;
+      margin-bottom: 24px;
+    }
+
+    .detail-body li { margin-bottom: 8px; }
+
+    .cta-row {
+      margin-top: 36px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-gold {
+      padding: 12px 26px;
+      background: var(--gold);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .btn-ghost {
+      padding: 12px 26px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 48px;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    @media (max-width: 600px) {
+      nav, footer { padding: 0 20px; }
+      footer { padding: 24px 20px; flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-brand" href="index.html#home">Wall Street Society</a>
+    <a class="back-link" href="index.html#events">← All Events</a>
+  </nav>
+
+  <main id="event-container"></main>
+
+  <footer>
+    <span>© 2026 Wall Street Society</span>
+    <span>wallstreetsociety.in</span>
+  </footer>
+
+  <script>
+    const EVENTS = {
+      "stock-pitch": {
+        tag: "Flagship Competition",
+        title: "Annual Stock Pitch Invitational",
+        date: "February 2027",
+        venue: "Main Auditorium / Campus",
+        eligibility: "Open to all students (Teams of 2–3)",
+        paragraphs: [
+          "Participants will select a publicly listed company and present a conviction-backed investment thesis—complete with valuation, catalysts, and key risks.",
+          "Shortlisted teams will defend their ideas in front of a panel of judges and answer live Q&A on capital allocation and market positioning."
+        ],
+        highlights: [
+          "8-minute pitch + 5-minute judge Q&A per team",
+          "Submission of a 1-page tear sheet or slide deck prior to pitch day",
+          "Feedback on thesis clarity, numbers, and risk framing"
+        ]
+      },
+      "dcf-lab": {
+        tag: "Hands-On Workshop",
+        title: "Financial Modeling & DCF Lab",
+        date: "March 2027",
+        venue: "Seminar Hall",
+        eligibility: "Club members & beginners welcome",
+        paragraphs: [
+          "A practical session walking through how analysts build a Discounted Cash Flow (DCF) valuation from historical financial statements.",
+          "Bring a laptop with Excel or Google Sheets—we will cover revenue drivers, WACC basics, terminal value, and common modeling mistakes."
+        ],
+        highlights: [
+          "Step-by-step live walkthrough with a sample company",
+          "Take-home model template for practice",
+          "Open Q&A on reading annual reports and footnotes"
+        ]
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const key = params.get("event");
+    const ev = EVENTS[key] || Object.values(EVENTS)[0];
+
+    document.title = `${ev.title} — Wall Street Society`;
+
+    document.getElementById("event-container").innerHTML = `
+      <p class="event-meta-top">${ev.tag}</p>
+      <h1>${ev.title}</h1>
+      <div class="info-box">
+        <div class="info-cell"><div class="info-label">Date</div><div class="info-val">${ev.date}</div></div>
+        <div class="info-cell"><div class="info-label">Venue</div><div class="info-val">${ev.venue}</div></div>
+        <div class="info-cell"><div class="info-label">Eligibility</div><div class="info-val">${ev.eligibility}</div></div>
+      </div>
+      <div class="detail-body">
+        ${ev.paragraphs.map(p => `<p>${p}</p>`).join("")}
+        <h2>What to Expect</h2>
+        <ul>${ev.highlights.map(item => `<li>${item}</li>`).join("")}</ul>
+      </div>
+      <div class="cta-row">
+        <a class="btn-gold" href="mailto:contact@wallstreetsociety.in?subject=Registration:%20${encodeURIComponent(ev.title)}">Register / Inquire</a>
+        <a class="btn-ghost" href="index.html#events">Back to Events</a>
+      </div>
+    `;
+  </script>
+</body>
+</html>
