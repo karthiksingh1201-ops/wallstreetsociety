@@ -596,16 +596,34 @@
     }
 
     /* ── RESPONSIVE ── */
-    @media (max-width: 768px) {
-      nav { padding: 0 24px; }
-      .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--border); padding: 24px; gap: 20px; }
-      .nav-links.open { display: flex; }
-      .hamburger { display: flex; }
-      section { padding: 72px 24px; }
-      #about { grid-template-columns: 1fr; gap: 40px; }
-      .about-visual { display: none; }
-      footer { flex-direction: column; text-align: center; }
-    }
+@media (max-width: 768px) {
+  nav { padding: 0 24px; }
+  .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--border); padding: 24px; gap: 20px; }
+  .nav-links.open { display: flex; }
+  .hamburger { display: flex; }
+  section { padding: 72px 24px; }
+  #about { grid-template-columns: 1fr; gap: 40px; }
+  .about-visual { display: none; }
+  footer { flex-direction: column; text-align: center; }
+
+  #team .team-grid {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    background: transparent;
+    border: none;
+    padding-bottom: 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #team .member-card {
+    flex: 0 0 78%;
+    scroll-snap-align: start;
+    border: 1px solid var(--border);
+  }
+}
   </style>
 </head>
 <body>
@@ -748,7 +766,7 @@
       <h3 class="member-name">Yashdeep Dash</h3>
       <p class="member-bio">Final year B.Com student. Passionate about equity research and building a research culture on campus.</p>
       <div class="member-links">
-        <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+        <a href="https://www.linkedin.com/in/yashdeep-dash-673535280" target="_blank">LinkedIn ↗</a>
       </div>
     </div>
 
@@ -926,7 +944,7 @@
       <div>
         <p class="event-date">UPCOMING &nbsp;·&nbsp; FEB 2027</p>
         <h3 class="event-title">Aureus </h3>
-        <p class="event-desc">Fun Finance Week </p>
+        <p class="event-desc">Five Days, Multiple Experiences, One Finance Ecosystem. </p>
       </div>
       <a class="event-link" href="event-detail.html?event=dcf-lab">Know More →</a>
     </div>
@@ -948,7 +966,12 @@
   <div class="about-text">
     <p class="section-eyebrow">About</p>
     <h2 class="section-title">Why we exist</h2>
-    <p class="section-sub">Wall Street Society is a student-led finance club dedicated to building real-world market knowledge through research, debate, and community.</p>
+    <p class="section-sub">The Wall Street Society, the official finance and investment club of the Department of Commerce at Christ University, Central Campus, focuses on building financial expertise through a blend of academic
+      insight and practical exposure. Covering key areas such as market
+      strategy, valuations, financial analysis and investment research, the
+      society engages students through its weekly workshop series,
+      Weather Report, which breaks down current market trends and
+      introduces finance from the basics.</p>
     <ul class="about-list">
       <li>Original research papers on Indian and global markets</li>
       <li>Weekly market discussion sessions and stock pitches</li>
